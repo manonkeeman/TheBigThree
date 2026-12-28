@@ -7,7 +7,7 @@
     "start": "npx serve . -p 3000"
   },
   "devDependencies": {
-    "serve": "^14.2.6"
+    "serve": "^14.2.8"
   },
   "private": true
 }
